@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>بغداد للحلاقة | BAGHDAD BARBER</title>
+<style>
+:root{--bg:#0d0d0d;--panel:#171717;--gold:#c9a45c;--muted:#aaa;--line:#333}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f1e8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid #292929}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:19px}.brand small{display:block;color:#eee;letter-spacing:0;font-size:12px;font-weight:500}
+nav{display:flex;gap:22px;color:#ccc;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{min-height:540px;display:grid;place-items:center;text-align:center;padding:70px 0;background:radial-gradient(ellipse at 50% 35%,#302719 0%,#17140f 28%,#0d0d0d 68%)}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(42px,8vw,76px);line-height:1.1;margin:18px 0 12px;font-weight:900}.hero h1 span{color:var(--gold)}.hero p{color:#c6c0b5;margin:0 auto 28px;max-width:560px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:7px;background:var(--gold);color:#15110a;font-weight:800;border:1px solid var(--gold);cursor:pointer}.btn.outline{background:transparent;color:var(--gold)}.btn:hover{filter:brightness(1.1)}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:32px}.section-head small{color:var(--gold);letter-spacing:3px}.section-head h2{font-size:32px;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#1b1b1b,#121212);border:1px solid #333;border-radius:12px;padding:27px 22px;text-align:center}.symbol{width:48px;height:48px;margin:0 auto 14px;border:1px solid #80683e;border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}.card h3{margin:0 0 7px;font-size:19px}.price{font-size:27px;color:var(--gold);font-weight:900}.price small{font-size:12px;color:#aaa;font-weight:500}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-box{background:var(--panel);border:1px solid #303030;border-radius:12px;padding:25px}.info-box h3{color:var(--gold);margin-top:0}.info-box p{margin:8px 0;color:#ddd}.info-box a{color:var(--gold);direction:ltr;unicode-bidi:embed;display:inline-block}
+footer{border-top:1px solid #292929;text-align:center;padding:24px;color:#888;font-size:13px}
+.admin-toggle{position:fixed;left:16px;bottom:16px;z-index:5;background:#202020;border:1px solid #5e4c2c;color:var(--gold);border-radius:50px;padding:10px 16px;cursor:pointer}
+.admin{display:none;position:fixed;inset:0;background:#000b;z-index:10;overflow:auto;padding:24px}.admin.open{display:block}.admin-panel{max-width:560px;margin:35px auto;background:#181818;border:1px solid #6b5731;border-radius:14px;padding:22px}.admin-top{display:flex;justify-content:space-between;align-items:center}.admin h2{color:var(--gold);margin:0}.close{background:none;color:white;border:0;font-size:26px;cursor:pointer}.field{margin:14px 0}.field label{display:block;color:#ccc;margin-bottom:5px;font-size:14px}.field input{width:100%;padding:12px;background:#0d0d0d;color:white;border:1px solid #444;border-radius:7px;font:inherit;direction:rtl}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.hint{font-size:12px;color:#999;margin-top:12px}
+@media(max-width:700px){nav{gap:12px;font-size:12px}.cards{grid-template-columns:1fr}.info{grid-template-columns:1fr}.hero{min-height:470px}.brand{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#">BAGHDAD BARBER<small>بغداد للحلاقة الرجالية</small></a>
+  <nav><a href="#services">الخدمات</a><a href="#contact">العنوان والتواصل</a></nav>
+</header>
+</div>
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="eyebrow">أناقة • دقة • عناية</div>
+  <h1>بغداد <span>للحلاقة</span></h1>
+  <p>إطلالة مرتبة تبدأ من التفاصيل. نعتني بمظهرك ونقدّم لك خدمات الحلاقة والتحديد والتسريحة.</p>
+  <div class="actions">
+   <a class="btn" id="bookBtn" href="https://wa.me/9647730163138" target="_blank" rel="noopener">احجز عبر واتساب</a>
+   <a class="btn outline" href="#services">استعرض الأسعار</a>
+  </div>
+ </div>
+</section>
+<section id="services">
+ <div class="wrap">
+  <div class="section-head"><small>خدماتنا</small><h2>قائمة الأسعار</h2><p>خدماتنا وأسعارنا بالدينار العراقي</p></div>
+  <div class="cards">
+   <article class="card"><div class="symbol">✦</div><h3 id="name0">الحلاقة الشاملة</h3><div class="price"><span id="price0">25,000</span> <small>د.ع</small></div></article>
+   <article class="card"><div class="symbol">✧</div><h3 id="name1">التحديد</h3><div class="price"><span id="price1">10,000</span> <small>د.ع</small></div></article>
+   <article class="card"><div class="symbol">✂</div><h3 id="name2">التسريحة</h3><div class="price"><span id="price2">5,000</span> <small>د.ع</small></div></article>
+  </div>
+ </div>
+</section>
+<section id="contact">
+ <div class="wrap">
+  <div class="section-head"><small>زورونا</small><h2>العنوان والتواصل</h2><p>نسعد بزيارتكم في بغداد</p></div>
+  <div class="info">
+   <div class="info-box"><h3>موقع المحل</h3><p id="address">العرصات مقابل جامع الخضيري</p><a id="mapLink" href="https://www.google.com/maps/search/?api=1&query=العرصات+مقابل+جامع+الخضيري+بغداد" target="_blank" rel="noopener">افتح الموقع على الخريطة ↗</a></div>
+   <div class="info-box"><h3>اتصل بنا</h3><p>للحجز والاستفسار</p><p><a id="phone" href="tel:+9647730163138">0773 016 3138</a></p><a id="waLink" href="https://wa.me/9647730163138" target="_blank" rel="noopener">راسلنا على واتساب ↗</a></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>© <span id="year"></span> بغداد للحلاقة — جميع الحقوق محفوظة</footer>
+<button class="admin-toggle" id="openAdmin" type="button">⚙ لوحة التحكم</button>
+<div class="admin" id="admin" aria-hidden="true">
+ <div class="admin-panel">
+  <div class="admin-top"><h2>لوحة التحكم</h2><button class="close" id="closeAdmin" aria-label="إغلاق">×</button></div>
+  <p style="color:#aaa;font-size:13px">عدّل بيانات الموقع ثم اضغط حفظ.</p>
+  <div class="field"><label>اسم الخدمة الأولى</label><input id="editName0"></div>
+  <div class="field"><label>سعر الحلاقة الشاملة</label><input id="editPrice0" inputmode="numeric"></div>
+  <div class="field"><label>اسم الخدمة الثانية</label><input id="editName1"></div>
+  <div class="field"><label>سعر التحديد</label><input id="editPrice1" inputmode="numeric"></div>
+  <div class="field"><label>اسم الخدمة الثالثة</label><input id="editName2"></div>
+  <div class="field"><label>سعر التسريحة</label><input id="editPrice2" inputmode="numeric"></div>
+  <div class="field"><label>العنوان</label><input id="editAddress"></div>
+  <div class="field"><label>رقم الهاتف (بدون مفتاح الدولة)</label><input id="editPhone" inputmode="tel"></div>
+  <div class="admin-actions"><button class="btn" id="save" type="button">حفظ التعديلات</button><button class="btn outline" id="reset" type="button">استعادة البيانات الأصلية</button></div>
+  <p class="hint">تنبيه: هذه النسخة تحفظ التعديلات داخل نفس المتصفح والجهاز فقط، وليست لوحة إدارة مشتركة على الإنترنت.</p>
+ </div>
+</div>
+<script>
+const defaults={names:["الحلاقة الشاملة","التحديد","التسريحة"],prices:["25,000","10,000","5,000"],address:"العرصات مقابل جامع الخضيري",phone:"0773 016 3138"};
+const $=id=>document.getElementById(id);
+function digits(s){return String(s||"").replace(/[^\d]/g,"")}
+function countryPhone(s){let d=digits(s);if(d.startsWith("0"))d=d.slice(1);if(!d.startsWith("964"))d="964"+d;return d}
+function load(){
+ let d={...defaults};try{const saved=JSON.parse(localStorage.getItem("baghdadBarberData")||"null");if(saved)d={...d,...saved}}catch(e){}
+ d.names.forEach((v,i)=>{$("name"+i).textContent=v;$("editName"+i).value=v});
+ d.prices.forEach((v,i)=>{$("price"+i).textContent=v;$("editPrice"+i).value=v});
+ $("address").textContent=d.address;$("editAddress").value=d.address;$("editPhone").value=d.phone;
+ const p=countryPhone(d.phone);$("phone").textContent=d.phone;$("phone").href="tel:+"+p;
+ $("waLink").href="https://wa.me/"+p;$("bookBtn").href="https://wa.me/"+p;
+ $("mapLink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(d.address+" بغداد");
+}
+$("year").textContent=new Date().getFullYear();
+$("openAdmin").addEventListener("click",()=>{$("admin").classList.add("open");$("admin").setAttribute("aria-hidden","false")});
+$("closeAdmin").addEventListener("click",()=>{$("admin").classList.remove("open");$("admin").setAttribute("aria-hidden","true")});
+$("admin").addEventListener("click",e=>{if(e.target===$("admin"))$("closeAdmin").click()});
+$("save").addEventListener("click",()=>{
+ const d={names:[0,1,2].map(i=>$("editName"+i).value.trim()||defaults.names[i]),prices:[0,1,2].map(i=>$("editPrice"+i).value.trim()||defaults.prices[i]),address:$("editAddress").value.trim()||defaults.address,phone:$("editPhone").value.trim()||defaults.phone};
+ localStorage.setItem("baghdadBarberData",JSON.stringify(d));load();alert("تم حفظ التعديلات على هذا الجهاز.");
+});
+$("reset").addEventListener("click",()=>{localStorage.removeItem("baghdadBarberData");load();alert("تمت استعادة البيانات الأصلية.")});
+load();
+</script>
+</body>
+</html>
